@@ -22,3 +22,19 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Python virtual environment
+python_engine/.venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Python environment secrets
+.env
+
+# Generated mapping data
+python_engine/data/raw/*
+python_engine/data/processed/*
+!python_engine/data/raw/.gitkeep
+!python_engine/data/processed/.gitkeep
